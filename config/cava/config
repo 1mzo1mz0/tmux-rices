@@ -1,0 +1,14 @@
+[general]
+bars = 12
+bar_width = 2
+bar_spacing = 1
+
+[color]
+background = '#1d2021'
+foreground = '#458588'
+
+[smoothing]
+noise_reduction = 77
+
+[output]
+method = noncurses

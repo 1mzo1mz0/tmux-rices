@@ -1,0 +1,239 @@
+TMUX KEYBINDS (prefix = `)
+================================
+` + |            Split vertical
+` + -            Split horizontal
+` + h/j/k/l      Move between panes
+` + H/J/K/L      Resize panes
+` + c            New window
+` + 1-9          Go to window
+` + r            Reload config
+` + d            Detach session
+` + [            Scroll mode (q to exit, j/k to scroll)
+` + x            Close pane
+` + n            Open nvim in new window
+` + t            Toggle scratch popup
+` + f            Fingers mode (highlight URLs/IPs)
+` + ?            Show this help
+
+HYPRLAND
+================================
+Super+T          foot (normal terminal)
+Super+Shift+T    Kitty + tmux (coding)
+
+NEOVIM MODES
+================================
+i                Insert mode
+v                Visual mode
+V                Visual line mode
+Ctrl+v           Visual block mode
+Esc              Back to normal mode
+:                Command mode
+
+MOVEMENT
+================================
+h/j/k/l          Left/down/up/right
+w                Next word
+b                Previous word
+e                End of word
+0                Start of line
+$                End of line
+gg               Top of file
+G                Bottom of file
+Ctrl+d           Half page down
+Ctrl+u           Half page up
+{/}              Jump paragraph up/down
+%                Jump to matching bracket
+
+EDITING
+================================
+x                Delete character
+dd               Delete line
+yy               Yank (copy) line
+p                Paste below
+P                Paste above
+u                Undo
+Ctrl+r           Redo
+ciw              Change inner word
+cit              Change inner tag
+di"              Delete inside quotes
+da"              Delete around quotes
+>>               Indent line
+<<               Unindent line
+~                Toggle case
+
+SEARCH
+================================
+/word            Search forward
+?word            Search backward
+n                Next result
+N                Previous result
+*                Search word under cursor
+:s/old/new/g     Replace in line
+:%s/old/new/g    Replace in file
+
+SPLITS
+================================
+Ctrl+h/j/k/l     Move between splits
+Ctrl+w+|         Max width split
+Ctrl+w+=         Equal splits
+:sp              Horizontal split
+:vsp             Vertical split
+
+LAZYVIM
+================================
+Space            Leader key
+Space+e          File explorer
+Space+ff         Find files
+Space+fg         Live grep
+Space+fb         Buffers
+Space+/          Comment line
+gcc              Comment line
+gd               Go to definition
+gr               Go to references
+K                Hover docs
+]d / [d          Next/prev diagnostic
+Space+xx         Diagnostics list
+Space+gg         Open lazygit
+:Lazy            Plugin manager
+:Mason           LSP installer
+
+LAZYGIT
+================================
+Space            Stage/unstage file
+c                Commit
+p                Push
+P                Pull
+b                Branches
+/                Search
+q                Quit
+
+BASH/TERMINAL ESSENTIALS
+================================
+Tab              Autocomplete
+Ctrl+f / ->      Accept zsh suggestion
+Ctrl+c           Kill process
+Ctrl+z           Suspend process
+fg               Resume suspended process
+Ctrl+l           Clear screen
+Ctrl+r           Search command history
+!!               Repeat last command
+sudo !!          Repeat last command as sudo
+cd -             Go to previous directory
+ls -la           List all files with details
+man command      Manual for any command
+command --help   Quick help for any command
+
+GIT
+================================
+git init         New repo
+git clone url    Clone repo
+git status       See changes
+git add .        Stage all changes
+git add file     Stage one file
+git commit -m "" Commit with message
+git push         Push to remote
+git pull         Pull from remote
+git log --oneline Compact commit history
+git diff         See unstaged changes
+git branch       List branches
+git checkout -b  New branch
+git merge branch Merge branch
+git stash        Stash changes temporarily
+git stash pop    Restore stashed changes
+
+CYBERSECURITY TOOLS
+================================
+nmap -sV host    Scan ports + services
+nmap -A host     Aggressive scan
+netstat -tulpn   Show open ports
+ss -tulpn        Modern netstat
+ping host        Test connectivity
+traceroute host  Trace network path
+whois domain     Domain info
+curl -I url      Show HTTP headers
+wget url         Download file
+ip a             Show network interfaces
+cat /etc/passwd  User accounts
+cat /etc/hosts   Hosts file
+chmod 777 file   Change permissions
+find / -perm     Find by permission
+grep -r text dir Search text recursively
+
+PYTHON
+================================
+python3 file.py  Run script
+python3 -m venv  Create virtualenv
+pip install pkg  Install package
+pip freeze       List installed packages
+python3 -c ""    Run one liner
+
+HARPOON
+================================
+Space+a          Add file to harpoon
+Ctrl+e           Open harpoon menu
+Ctrl+1/2/3/4     Jump to pinned file
+
+OIL (file manager)
+================================
+-                Open parent directory
+Enter            Open file/directory
+-                Go up a directory
+d                Delete
+r                Rename (just edit the text)
+:w               Save changes
+
+SURROUND
+================================
+ysiw"            Wrap word in quotes
+ysiw)            Wrap word in brackets
+cs"'             Change " to '
+ds"              Delete surrounding "
+
+FLASH
+================================
+s                Jump mode (type 2 chars to jump anywhere)
+
+TROUBLE
+================================
+Space+xx         Toggle diagnostics panel
+Space+xd         Document diagnostics
+
+BASH
+================================
+Ctrl+r           Fuzzy search history
+Ctrl+t           Fuzzy search files
+z dirname        Jump to directory (zoxide)
+eza / ll / lt    List files / detailed / tree
+bat file         View file with highlighting
+tldr command     Simple command examples
+rg pattern       Fast grep
+fd filename      Fast find
+
+TMUX RESURRECT
+================================
+` + Ctrl+s       Save session manually
+` + Ctrl+r       Restore session manually
+(auto saves every 10 mins)
+
+YAZI (file manager)
+================================
+` + e            Open yazi popup
+h/j/k/l          Navigate
+Space            Toggle select
+v                Visual select mode
+V                Select all
+y                Copy
+x                Cut
+p                Paste
+d                Delete
+r                Rename
+a                Create file (end with / for dir)
+f                Filter files
+/                Search with fd
+z                Jump with zoxide
+.                Toggle hidden files
+t                New tab
+[/]              Switch tabs
+c                Copy path
+Y                Copy filename
+q                Quit (cds terminal to current dir)
